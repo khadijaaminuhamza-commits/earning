@@ -1,0 +1,20 @@
+{
+    "7198720208": [
+        {
+            "user_id": "7517279474",
+            "name": "𝑨𝒉𝒎𝒆𝒓𝒅𝒆𝒆",
+            "tasks_completed": 1,
+            "reward_paid": false,
+            "joined": "2026-02-08 13:11:36.275886"
+        }
+    ],
+    "7517279474": [
+        {
+            "user_id": "8598130305",
+            "name": "Ahmad Iib",
+            "tasks_completed": 1,
+            "reward_paid": false,
+            "joined": "2026-02-08 15:17:46.897825"
+        }
+    ]
+}

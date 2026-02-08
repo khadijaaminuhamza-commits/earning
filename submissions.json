@@ -1,0 +1,18 @@
+{
+    "sub_7517279474_task_7198720208_1770560091_1770560170": {
+        "user_id": "7517279474",
+        "task_id": "task_7198720208_1770560091",
+        "photo_id": "AgACAgQAAxkBAANfaYiaqFFkothFqcdswGeD_2a11RIAArcNaxsttUhQMh6CE33qxGEBAAMCAAN5AAM6BA",
+        "status": "approved",
+        "submitted": "2026-02-08 15:16:10.228328",
+        "approved_at": "2026-02-08 15:16:52.399644"
+    },
+    "sub_8598130305_task_7198720208_1770560091_1770560328": {
+        "user_id": "8598130305",
+        "task_id": "task_7198720208_1770560091",
+        "photo_id": "AgACAgQAAxkBAAN8aYibRtiZCCUJw76ZuqIq99e7zt8AAiINaxtrTUlQrlceegqk4h8BAAMCAAN5AAM6BA",
+        "status": "approved",
+        "submitted": "2026-02-08 15:18:48.588347",
+        "approved_at": "2026-02-08 15:19:29.095539"
+    }
+}
